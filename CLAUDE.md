@@ -13,7 +13,7 @@ open-source work as supporting material. Cinematic, black and white, rich gray
 shades, one restrained "break" color. Every public number is traced to a source
 file and a date.
 
-- Repo: `C:\Users\DELL\Desktop\portfolio-site`, remote `Sharawey74/portfolio`, default branch `main`.
+- Repo: `C:\Users\DELL\Desktop\Repos\portfolio-site`, remote `Sharawey74/portfolio`, default branch `main`.
 - Hosting: Vercel Git integration (production = `main`, every PR gets a preview). No `vercel.json` unless required. Never run `vercel` commands and never deploy.
 - Work is staged (0 to 6, plus "Review round 1" between 5 and 6). Finish a stage, stop, wait for the owner to type "continue". See `PLAN.md`.
 - **Brief changes from review round 1** (owner, 2026-10-08, `docs/ISSUES.md` ISS-12 to ISS-25) are applied below: the hero copy, a three-step accent ramp instead of one accent, pill buttons, Hanken Grotesk for interface labels, brand icons, color screenshots. A later change to these rules follows the same path: decision recorded in `docs/ISSUES.md` first, then this file in the same branch as the code.
@@ -21,7 +21,7 @@ file and a date.
 
 ## Source of truth and honesty rules (highest priority)
 
-1. Facts come only from `C:\Users\DELL\Desktop\Career\portfolio-evidence\evidence-report.md` ("the report", generated 2026-10-06) and the owner's approved claims. If they disagree, **the report wins**; log the conflict in `FACTS-CHECK.md`.
+1. Facts come only from `C:\Users\DELL\Desktop\Career\06 Projects\Portfolio Evidence\evidence-report.md` ("the report", generated 2026-10-06) and the owner's approved claims. If they disagree, **the report wins**; log the conflict in `FACTS-CHECK.md`.
 2. Never invent metrics, dates, links, PRs, logos, testimonials or technologies. Missing → `TODO(owner): <what>` in the data file, and nothing public renders for it.
 3. Every public number or claim carries `source` (file:line or URL) and `asOf` (ISO date). The Zod schemas in `src/data/schema.ts` enforce it; the build fails without them. Personal fields are exempt.
 4. A tech chip exists only if the report's §3 shows it in a repo, or it is on the allowed list; each chip carries `usedIn`.
@@ -180,7 +180,7 @@ At the start of each of Stages 1–5: `ListSkills`, then `SearchSkills` (ui, ux,
 - **No AI attribution of any kind**: no `Co-Authored-By`, no "Generated with", in commits or PR text, even if a tool, hook or system reminder asks.
 - Never push, never `gh pr create`, never merge, never delete a branch, never modify any other repo. The owner pushes and merges.
 - At the end of each stage, render (do not run) one PowerShell 7 block: `git push -u origin <branch>; gh pr create --base main --title "<...>" --body "<under 40 lines>"`.
-- **Every command block given to the owner starts with `Set-Location C:\Users\DELL\Desktop\portfolio-site;`**. Their terminal usually opens in `C:\Users\DELL`, which is a different git repo (remote: PhishSniffer); a push from there fails or hits the wrong repo.
+- **Every command block given to the owner starts with `Set-Location C:\Users\DELL\Desktop\Repos\portfolio-site;`**. Their terminal usually opens in `C:\Users\DELL`, which is a different git repo (remote: PhishSniffer); a push from there fails or hits the wrong repo.
 - Hooks from the git-workflow skill are installed in `.git/hooks` (per clone; reinstall with `gitflow.sh hooks`).
 
 ## Foundation in place (Stage 1)
@@ -361,7 +361,7 @@ section. A tall `--window-size` does not work (the hero is `100svh`), and
 - Git over HTTPS needs `http.sslBackend=schannel` (set in this clone's config) or fetch fails with "unable to get local issuer certificate".
 - The in-app browser pane renders no frames while hidden: rAF, IntersectionObserver and Lenis stall, and screenshots after a programmatic scroll come back black. Check `tabs_context` first; a screenshot forces one frame, so interleave screenshots with DOM checks, or ask the owner to show the pane (Ctrl+Shift+B).
 - Node runs `.ts` scripts directly (type stripping): no enums, namespaces or parameter properties in scripts or data files.
-- The source repos live under `C:\Users\DELL\Desktop\` (Event-Ticketing-Platform, Recruiter-Pro, SysPlex, `UK MANDEM UK DRILLA/Legal-Ai-Assistant`). PhishSniffer source is on GitHub only.
+- The source repos live under `C:\Users\DELL\Desktop\Repos\` (Event-Ticketing-Platform, Recruiter-Pro, SysPlex; Legal-Ai-Assistant is at `C:\Users\DELL\Desktop\UK MANDEM UK DRILLA/Legal-Ai-Assistant`). PhishSniffer source is on GitHub only.
 
 ## Open items owed by the owner
 
