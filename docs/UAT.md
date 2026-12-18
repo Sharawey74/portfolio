@@ -24,7 +24,7 @@ are not repeated here. The design-rule audit this script follows up on is
 Production build on your machine (closest to Vercel):
 
 ```powershell
-Set-Location C:\Users\DELL\Desktop\portfolio-site; npm ci; npm run build; npm start
+Set-Location C:\Users\DELL\Desktop\Repos\portfolio-site; npm ci; npm run build; npm start
 ```
 
 Open `http://localhost:3000`. To test on your phone over Wi-Fi, run
